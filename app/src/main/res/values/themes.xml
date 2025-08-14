@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème principal clair -->
+    <style name="Theme.RestaurantApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Couleurs principales -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+
+        <!-- Fond global -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- Style par défaut pour TextInputLayout -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+
+        <!-- Forcer l'Outlined par défaut -->
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeColor">@color/purple_500</item>
+
+        <!-- Boutons Material par défaut -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button.OutlinedButton</item>
+    </style>
+
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="4dp">
+
+    <!-- Champ Nom -->
+    <EditText
+        android:id="@+id/editNom"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:hint="Nom"
+        android:inputType="textPersonName" />
+
+    <!-- Champ Quantité -->
+    <EditText
+        android:id="@+id/editQuantite"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="Qté"
+        android:inputType="number" />
+
+    <!-- Case ES -->
+    <CheckBox
+        android:id="@+id/checkES"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ES" />
+
+    <!-- Case HS -->
+    <CheckBox
+        android:id="@+id/checkHS"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HS" />
+
+    <!-- Bouton de suppression -->
+    <ImageButton
+        android:id="@+id/btnDelete"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Supprimer cet élément" />
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#2B2B2B">
+
+    <Button
+        android:id="@+id/btnFruitsLegumes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fruits &amp; Légumes"
+        android:background="#FF8C00"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnMetro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Métro"
+        android:background="#FF8C00"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnSaisons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saisons"
+        android:background="#FF8C00"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

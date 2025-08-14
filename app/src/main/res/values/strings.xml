@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RestaurantApp</string>
+    <string name="delete_item">Supprimer l\'objet</string>
+    <string name="add">Ajouter</string>
+    <string name="buy_all">Tout acheter</string>
+    <string name="product">Produit</string>
+
+    <!-- Format pour la quantité -->
+    <string name="quantite_format">%1$d x</string>
+
+    <!-- Nouveaux ajouts pour les textes hardcodés -->
+    <string name="metro_title">Liste Metro</string>
+    <string name="symbol_euro">€</string>
+    <string name="symbol_plus">+</string>
+</resources>

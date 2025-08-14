@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Titre en haut, fixé -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/metroTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/metro_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp" />
+
+    <!-- Liste scrollable -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewMetro"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp" />
+
+    <!-- Boutons -->
+    <LinearLayout
+        android:id="@+id/bottomButtonLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:padding="16dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/fabBuyAllMetro"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:text="@string/symbol_euro"
+            android:textSize="24sp"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="16dp"
+            app:cornerRadius="40dp"
+            app:backgroundTint="@color/purple_500" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/fabAddMetro"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:text="@string/symbol_plus"
+            android:textSize="32sp"
+            android:textColor="@android:color/white"
+            app:cornerRadius="40dp"
+            app:backgroundTint="@color/purple_500" />
+    </LinearLayout>
+
+</LinearLayout>
